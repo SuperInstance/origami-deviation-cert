@@ -1,0 +1,126 @@
+ROOTGATE origami-deviation-cert msrv=1.86.0 feat=none src=/home/proart/tmp/wt-grok7-origami/.research-cache/rnd/origami-deviation-cert
+--- prereg sidecars
+PRE-REGISTRATION.md: OK
+--- prereg md hashes
+d71d2b4a9c3650801a3c9c2b0e544bfc369fdec0cf9291029ca56d9d40ec3259  PRE-REGISTRATION.md
+=== stable_test
+   Compiling honest-core v0.1.2
+   Compiling interval-core v0.1.4
+   Compiling weight-journal v0.1.2
+   Compiling deterministic-transcendental v0.1.2
+   Compiling dyadic-exact v0.1.0
+   Compiling dna-snap v0.1.0
+   Compiling determinism-cert v0.2.0
+   Compiling receipt-ledger v0.2.2
+   Compiling manifest-audit-verifier v0.1.1
+   Compiling camel-exact v0.2.0
+   Compiling origami-deviation-cert v0.1.0 (/home/proart/tmp/rootgate/origami-deviation-cert)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.18s
+     Running unittests src/lib.rs (target/debug/deps/origami_deviation_cert-1f98f44b4273535c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/score_corpus.rs (target/debug/deps/score_corpus-9df97d317a4c5c2a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kills.rs (target/debug/deps/kills-83c8c2300caaa232)
+
+running 11 tests
+test k1_float_refused_at_exact_field ... ok
+test k2_curved_refused_by_coverage ... ok
+test k2_indel_refused_by_coverage ... ok
+test k1_missing_vstrands_refused_at_field ... ok
+test k2_wireframe_refused_by_coverage ... ok
+test honeycomb_and_subsets_issue ... ok
+test k1_noncanonical_refused ... ok
+test k5_forged_stored_verdict_rejected ... ok
+test k4_two_issues_are_byte_identical ... ok
+test k3_planted_shift_fails_and_ideal_claim_passes ... ok
+test shipped_corpus_design_issues ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+   Doc-tests origami_deviation_cert
+
+running 2 tests
+test src/lib.rs - (line 13) ... ok
+test src/lib.rs - ReadmeDoctests (line 72) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.17s
+
+stable_test_EXIT=0
+=== msrv_test
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling honest-core v0.1.2
+   Compiling deterministic-transcendental v0.1.2
+   Compiling dyadic-exact v0.1.0
+   Compiling weight-journal v0.1.2
+   Compiling interval-core v0.1.4
+   Compiling receipt-ledger v0.2.2
+   Compiling dna-snap v0.1.0
+   Compiling determinism-cert v0.2.0
+   Compiling camel-exact v0.2.0
+   Compiling manifest-audit-verifier v0.1.1
+   Compiling origami-deviation-cert v0.1.0 (/home/proart/tmp/rootgate/origami-deviation-cert)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.60s
+     Running unittests src/lib.rs (target/debug/deps/origami_deviation_cert-27360699371c7a89)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/score_corpus.rs (target/debug/deps/score_corpus-1d2f373afa395a9e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kills.rs (target/debug/deps/kills-c7e37a5e9a7880bb)
+
+running 11 tests
+test k4_two_issues_are_byte_identical ... ok
+test k5_forged_stored_verdict_rejected ... ok
+test k3_planted_shift_fails_and_ideal_claim_passes ... ok
+test k1_missing_vstrands_refused_at_field ... ok
+test k1_float_refused_at_exact_field ... ok
+test k2_curved_refused_by_coverage ... ok
+test k2_indel_refused_by_coverage ... ok
+test k2_wireframe_refused_by_coverage ... ok
+test k1_noncanonical_refused ... ok
+test shipped_corpus_design_issues ... ok
+test honeycomb_and_subsets_issue ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.46s
+
+   Doc-tests origami_deviation_cert
+
+running 2 tests
+test src/lib.rs - (line 13) ... ok
+test src/lib.rs - ReadmeDoctests (line 72) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.62s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking honest-core v0.1.2
+    Checking deterministic-transcendental v0.1.2
+    Checking interval-core v0.1.4
+    Checking dyadic-exact v0.1.0
+    Checking weight-journal v0.1.2
+    Checking receipt-ledger v0.2.2
+    Checking determinism-cert v0.2.0
+    Checking dna-snap v0.1.0
+    Checking camel-exact v0.2.0
+    Checking manifest-audit-verifier v0.1.1
+    Checking origami-deviation-cert v0.1.0 (/home/proart/tmp/rootgate/origami-deviation-cert)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.15s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY origami-deviation-cert feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0

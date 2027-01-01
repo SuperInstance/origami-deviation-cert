@@ -1,0 +1,1 @@
+{"crossovers":[[0,8,1,8]],"grid":"square","helices":[{"bases":32,"col":0,"num":0,"row":0},{"bases":32,"col":0,"num":1,"row":1}],"name":"scadnano-fixture","origami_deviation_subset":"scadnano-lattice-v1"}
